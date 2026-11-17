@@ -1,0 +1,31 @@
+<?php
+
+return [
+    'required' => ':attribute wajib diisi.',
+    'string' => ':attribute harus berupa teks.',
+    'integer' => ':attribute harus berupa bilangan bulat.',
+    'numeric' => ':attribute harus berupa angka.',
+    'array' => ':attribute tidak valid.',
+    'date' => ':attribute bukan tanggal yang valid.',
+    'in' => ':attribute yang dipilih tidak valid.',
+    'exists' => ':attribute yang dipilih tidak valid.',
+    'unique' => ':attribute sudah dipakai.',
+    'confirmed' => 'Konfirmasi :attribute tidak cocok.',
+    'different' => ':attribute harus berbeda dengan :other.',
+    'regex' => 'Format :attribute tidak valid.',
+    'starts_with' => ':attribute harus diawali: :values.',
+    'before_or_equal' => ':attribute tidak boleh melewati :date.',
+    'gt' => ['numeric' => ':attribute harus lebih besar dari :value.'],
+    'between' => ['numeric' => ':attribute harus antara :min dan :max.', 'string' => ':attribute harus antara :min dan :max karakter.'],
+    'min' => ['numeric' => ':attribute minimal :min.', 'string' => ':attribute minimal :min karakter.', 'array' => 'Pilih minimal :min item.'],
+    'max' => ['numeric' => ':attribute maksimal :max.', 'string' => ':attribute maksimal :max karakter.', 'array' => 'Maksimal :max item.'],
+    'password' => ['min' => ':attribute minimal :min karakter.'],
+    'attributes' => [
+        'nama' => 'Nama', 'username' => 'Username', 'password' => 'Password', 'password_lama' => 'Password lama',
+        'password_baru' => 'Password baru', 'phone' => 'Nomor HP', 'meja' => 'Nomor meja', 'metode_bayar' => 'Metode bayar',
+        'items' => 'Item pesanan', 'satuan' => 'Satuan', 'stok' => 'Stok', 'stok_minimum' => 'Batas minimum',
+        'harga_per_satuan' => 'Harga per satuan', 'harga_jual' => 'Harga jual', 'category_id' => 'Kategori',
+        'takaran' => 'Takaran', 'ingredient_id' => 'Bahan', 'jumlah' => 'Jumlah', 'tanggal' => 'Tanggal',
+        'total_biaya' => 'Total biaya', 'pemasok' => 'Pemasok', 'status' => 'Status', 'dari' => 'Tanggal awal', 'sampai' => 'Tanggal akhir',
+    ],
+];
