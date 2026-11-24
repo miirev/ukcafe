@@ -114,3 +114,9 @@ APK Android tidak dibuat; hanya REST API untuk Pelanggan yang tersedia. Butir 12
 Pembuatan pesanan oleh Kasir di web belum tersambung: KasirController sudah memiliki create()/store() dan view pesanan-form, tetapi rutenya belum terdaftar di routes/web.php. Karena itu butir 3, 4, dan 7 tidak diklaim.
 DatabaseSeeder memanggil CsvSeeder (pengimpor CSV lama dari folder database/csv/). Seeder itu tidak mencocokkan nama bahan salah ketik, dan mencatat baris stock_ins demo yang bisa berulang bila dijalankan ulang. Karena itu langkah di bagian 3 memakai seeder per kelas, bukan db:seed polos.
 Folder docs/ berisi ERD dan UML dalam format Mermaid (.md), belum berupa gambar.
+
+10. Referensi dan Bantuan
+Dokumen soal UKK RPL 2026/2027 (Soal 3 Varian C: Kafe) untuk aturan bisnis, data awal, layanan Supplier, self-check, dan format README.
+Dokumentasi resmi Laravel 11 dan PHP 8.2 untuk migrasi, Eloquent, middleware, service (`OrderService`, `SupplierService`), helper (`Unit`, `Text`), dan command `ImportDataAwal`.
+Catatan endpoint dan diagram di `docs/api.md`, `docs/erd.md`, dan `docs/uml.md`.
+Asisten AI digunakan untuk membantu draf awal kode, pengecekan alur, dan merapikan dokumentasi. Bagian konfigurasi, alur data, pengisian self-check, serta penyesuaian/pengecekan bagian yang belum selesai diperiksa dan disesuaikan sendiri agar sesuai dengan kondisi kode.
